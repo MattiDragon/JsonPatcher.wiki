@@ -1,3 +1,3 @@
 * [Home](Home)
 * [Language](Language)
-  * [Loops](Language/Loops)
+  * [Loops](Loops)
