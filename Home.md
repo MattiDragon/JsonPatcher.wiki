@@ -3,7 +3,7 @@ This wiki documents the JsonPatcher language and standard library.
 It's primarily targeted for people who already have some programming experience.
 
 The language is a pretty standard c-like language with a few unique features.
-You can check out the example scripts for some examples of what the language looks like and how to use it.
+You can check out some [examples in the test mod](https://github.com/MattiDragon/JsonPatcher/tree/1.20.1/src/test/resources) for some examples of what the language looks like and how to use it.
 This wiki mostly contains information on how individual language features work.
 
 To create your first patch, check out the [Creating a Patch](Creating%20a%20Patch) page.

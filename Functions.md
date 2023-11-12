@@ -10,15 +10,15 @@ math.sin(1);
 ```
 
 ## Defining Functions
-Functions are defined by the function keyword, followed by an optional name, a list of arguments, and a body.
-If the name is omitted then the function declaration will return a function value. 
-If the name is present then the function will be bound to an immutable variable with that name.
+Functions are defined by the function keyword, followed by a name, a list of arguments, and a body.
+The function will be bound to an immutable variable with the specified name.
+Functions can also be defined with arrow syntax. The arrow syntax is an expression and will return the function.
 ```py
 function add(a, b) {
     return a + b;
 }
 
-var subtract = function(a, b) {
+var subtract = (a, b) -> {
     return a - b;
 };
 ```

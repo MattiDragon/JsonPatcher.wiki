@@ -8,7 +8,7 @@ but the addition of functions as values allows for easier creation of libraries.
 
 ## Strings
 Strings are created by surrounding text with double quotes: `"Hello, world!"`.
-String literals in jsonpatcher support basic escaping.
+String literals in jsonpatcher support basic escaping: `\n`, `\r`, `\t`, `\b`, `\"`, `\'`, `\\`, `\0` (null), `\x` (unicode escape), `\u` (unicode escape).
 Strings can be concatenated with `+` and repeated with `*`: 
 ```py
 "Hello, " + "world!" # -> "Hello, World!" 

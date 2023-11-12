@@ -125,6 +125,7 @@ a is string; # false
 
 ## Property and Array Access
 The dot operator `.` is used to access properties on objects through literal keys.
+Literal names can be surrounded by single quotes to escape and names that would otherwise be invalid.
 When the key you want to access is dynamic you can use a variable with the bracket operator `[]` instead.
 This is also how you access arrays, albeit with numeric keys. 
 All these operators form [references](Structure#references) which can be used in operators that assign values.
