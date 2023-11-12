@@ -6,6 +6,8 @@ The language is a pretty standard c-like language with a few unique features.
 You can check out the example scripts for some examples of what the language looks like and how to use it.
 This wiki mostly contains information on how individual language features work.
 
+To create your first patch, check out the [Creating a Patch](Creating%20a%20Patch) page.
+After that you'll want to learn more about the language. 
 Some pages that are a good place to start are:
 * [Structure](Structure) explains the general structure of programs in the language and defines terms that are used throughout the wiki.
 * [Types](Types) explains the different types in the language and how they work.
@@ -14,4 +16,4 @@ Some pages that are a good place to start are:
 * [Variables](Variables) explains how variables are used. 
 
 You might also want to read up on the [Standard Library](Standard%20Library) to see what functions are available,
-as well as [Statements](Statements) to see the syntax for different statements.
+as well as [Statements](Statements) to see the syntax for different statements. 
