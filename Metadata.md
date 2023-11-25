@@ -63,3 +63,23 @@ It's value should be a boolean. If it's `false`, the patch will not be applied.
 @enabled false;
 ```
 This is useful the debugging as you don't have to comment out the entire patch or rename the file to disable it.
+
+## Metapatch
+The `@metapatch` tag is used to specify that the patch is a metapatch.
+Metapatches are patches that instead of patching files, creates and deletes them.
+This is useful for dynamically generating files or copying them around.
+The contents of the tag are ignored, and it's recommended to be left empty.
+See [Metapatches](Metapatches) for more information.
+```py
+@metapatch;
+```
+
+## Priority
+The priority tag is used to specify the priority of the patch.
+It's value should be a number. Higher numbers apply later.
+The default priority is 0. Metapatches have a separate priority.
+```py
+@priority 1; # This patch will apply after patches with priority 0
+```
+Priority is useful for making sure patches apply in the correct order.
+However, it's often enough to just order the packs containing the patches.
