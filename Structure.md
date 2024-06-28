@@ -9,10 +9,10 @@ An expression can be the application of some operator or a literal value.
 Expressions are combined inside each other to form more complex expressions.
 
 You can read more on different kinds of expressions on the following pages:
-* [Operators](Operators)
-* [Types](Types) (explains literals)
-* [Variables](Variables)
-* [Functions](Functions)
+* [[Operators]]
+* [[Types]] (explains literals)
+* [[Variables]]
+* [[Functions]]
 * [Root Object](Root%20Object#the--)
 
 ## References

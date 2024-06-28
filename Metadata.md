@@ -69,7 +69,7 @@ The `@metapatch` tag is used to specify that the patch is a metapatch.
 Metapatches are patches that instead of patching files, creates and deletes them.
 This is useful for dynamically generating files or copying them around.
 The contents of the tag are ignored, and it's recommended to be left empty.
-See [Metapatches](Metapatches) for more information.
+See [[Metapatches]] for more information.
 ```py
 @metapatch;
 ```

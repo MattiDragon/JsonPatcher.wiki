@@ -28,8 +28,27 @@ When defining a function you specify the arguments that it should accept as a co
 The special name `$` can be used to bind an argument as the root object of the body. 
 If this isn't done, the root object is the one of defining scope.
 
-When calling a function the arguments are passed in inside the parentheses of the call in the same order as in the definition.
-The argument counts have to match exactly for any custom defined functions. Standard library functions may have variants with different argument counts.
+Function arguments may optionally be followed by an equals sign and an expression for a default value.
+Default values are evaluated each time a function is executed and all required arguments must appear before any optional arguments.
+Named arguments are *not* supported. This means that optional arguments must be passed positionally like regular arguments.
+
+The last argument in a function may optionally be followed by `*`. This indicates a *varargs* argument.
+When calling the function, all extra arguments at the end will be collected into an array and passed to the function as this parameter.
+Varargs arguments are considered optional, and can thus appear after other optional arguments.
+
+```py
+function example(
+    a,
+    b = math.sin(5), # Default values can be any expression
+    c = "a",
+    d* # Varargs argument
+) {}
+
+example(10);
+example(10, 3);
+example(10, 3, "b");
+example(10, 3, "b", "more", "arguments");
+```
 
 ## Functions as Values
 In jsonpatcher functions are values, just like objects and arrays.

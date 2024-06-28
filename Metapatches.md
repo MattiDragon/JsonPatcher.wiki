@@ -14,11 +14,40 @@ An example of a metapatch can be found [here](https://github.com/MattiDragon/Jso
 
 ## The library
 Metapatches have a special `metapatch` library available.
-It contains three functions: `createFile`, `deleteFile`, and `getFile`.
-They are used to create, delete, and read files respectively.
 
-|   Function   |           Arguments            | Returns  | Description                                                                         |
-|:------------:|:------------------------------:|:--------:|:------------------------------------------------------------------------------------|
-| `createFile` | `path: string`, `content: any` |  `void`  | Creates a file at the specified path with the specified content, converted to json. |
-| `deleteFile` |         `path: string`         |  `void`  | Deletes the file at the specified path.                                             |
-|  `getFile`   |         `path: string`         | `object` | Reads the file at the specified path and returns its content as json.               |
+### Module `metapatch`
+
+*Available at `"metapatch"`*
+
+A special library available to metapatch patches.
+Provides tools to create, query and remove files on a higher level.
+
+
+#### Function `metapatch.createFile`
+
+*Definition: `(path: string, content: any) -> void`*
+
+Creates a file at the specified path with the specified content, converted to json.
+
+
+#### Function `metapatch.deleteFile`
+
+*Definition: `(path: string) -> void`*
+
+Deletes the file at the specified path.
+
+
+#### Function `metapatch.deleteFiles`
+
+*Definition: `(path: string | array | object) -> void`*
+
+Deletes files matching the specified target selector.
+The syntax of the selector is the same as is used in the `@target` metadata.
+
+
+#### Function `metapatch.getFile`
+
+*Definition: `(path: string) -> object`*
+
+Reads the file at the specified path and returns its content as json.
+

@@ -32,7 +32,7 @@ At the top add the following line:
 This is required to let JsonPatcher know what version of the language you're using. 
 Currently only version 1 is supported, but this can change in the future.
 
-Next, add a target selector. Thís is an example of a simple selector. See the [Metadata](Metadata) page for more information.
+Next, add a target selector. Thís is an example of a simple selector. See the [[Metadata]] page for more information.
 ```py
 @target "minecraft:recipes/stick.json";
 ```

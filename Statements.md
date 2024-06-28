@@ -15,7 +15,7 @@ value = 1; # This is an expression statement
 ## Block Statement
 The block statement is used to group statements together and create a new scope.
 It consists of a list of statements surrounded by curly braces.
-The statements are executed in order. Read [If, Else and Blocks](If%2C%20Else%20and%20Blocks) for more information.
+The statements are executed in order. Read [[If, Else and Blocks]] for more information.
 
 ```py
 {
@@ -26,19 +26,19 @@ The statements are executed in order. Read [If, Else and Blocks](If%2C%20Else%20
 ```
 
 ## If and Else Statement
-Read [If, Else and Blocks](If%2C%20Else%20and%20Blocks) for more information.
+Read [[If, Else and Blocks]] for more information.
 
 ## While, For, Foreach, Break and Continue Statements
-Read [Loops](Loops) for more information.
+Read [[Loops]] for more information.
 
 ## Function Declaration and Return Statement
 The return statement is used to return a value from a function.
 Functions declarations with a name are also statements.
-Read [Functions](Functions) for more information.
+Read [[Functions]] for more information.
 
 ## Variable Declarations
 Variable declarations are statements.
-Read [Variables](Variables) for more information.
+Read [[Variables]] for more information.
 
 ## Import Statement
 The import statement is used to import other files as libraries.

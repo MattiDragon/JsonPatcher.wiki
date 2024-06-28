@@ -74,5 +74,5 @@ There is no standard library for objects (yet).
 
 ## Functions
 Functions are values that can be passed around and called. 
-For more information on functions, see [Functions](Functions).
+For more information on functions, see [[Functions]].
 They have a few standard library functions, viewable at [Standard Library/Functions](Standard%20Library#functions).
