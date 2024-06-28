@@ -3,8 +3,8 @@ Doc files should be copied from the lang or mod repo for use here and should not
 
 Commands to gen stdlibs page:
     cd .\tools\stdlibgen
-    java -jar .\JsonPatcher-Docs-1.0.0-all.jar -i "libs/arrays.jsonpatch;libs/debug.jsonpatch;libs/functions.jsonpatch;libs/math.jsonpatch;libs/objects.jsonpatch;libs/strings.jsonpatch" -j -header .\stdlib_header.md -o "../../Standard Library.md"
+    java -jar .\JsonPatcher-Docs-1.0.0-all.jar -i "libs/arrays.jsonpatch;libs/debug.jsonpatch;libs/functions.jsonpatch;libs/math.jsonpatch;libs/objects.jsonpatch;libs/strings.jsonpatch" -j -header .\stdlib_header -o "../../Standard Library.md"
 
 Commands to gen metapatches page:
     cd .\tools\stdlibgen
-    java -jar .\JsonPatcher-Docs-1.0.0-all.jar -i .\metapatch_docs.jsonpatch -header .\metapatch_header.md -headings 3 -o ../../Metapatches.md
+    java -jar .\JsonPatcher-Docs-1.0.0-all.jar -i .\metapatch_docs.jsonpatch -header .\metapatch_header -headings 3 -o ../../Metapatches.md
